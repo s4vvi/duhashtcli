@@ -1,0 +1,10 @@
+[package]
+name = "duhashtcli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+clap = { version = "4.5.53", features = ["derive"] }
+clap-stdin = "0.8.0"
+log = "0.4.29"
